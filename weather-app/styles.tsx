@@ -1,0 +1,105 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#1A1C2E",
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 20,
+  },
+  card: {
+    width: "100%",
+    backgroundColor: "#2E334E",
+    borderRadius: 20,
+    padding: 24,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 10 },
+    shadowOpacity: 0.3,
+    shadowRadius: 20,
+    elevation: 8,
+  },
+  headerTitle: {
+    fontSize: 24,
+    fontWeight: "bold",
+    color: "#FFFFFF",
+    textAlign: "center",
+    marginBottom: 20,
+  },
+  searchRow: {
+    flexDirection: "row",
+    marginBottom: 15,
+  },
+  input: {
+    flex: 1,
+    backgroundColor: "#1A1C2E",
+    color: "#FFFFFF",
+    borderRadius: 12,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    fontSize: 16,
+    marginRight: 10,
+    borderWidth: 1,
+    borderColor: "#3E4568",
+  },
+  searchButton: {
+    backgroundColor: "#4C6EF5",
+    borderRadius: 12,
+    paddingHorizontal: 18,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  buttonText: {
+    color: "#FFFFFF",
+    fontWeight: "bold",
+    fontSize: 15,
+  },
+  errorText: {
+    color: "#FF6B6B",
+    textAlign: "center",
+    marginVertical: 10,
+    fontSize: 14,
+  },
+  weatherDetails: {
+    alignItems: "center",
+    marginTop: 15,
+  },
+  locationText: {
+    fontSize: 22,
+    fontWeight: "600",
+    color: "#E4E9F2",
+  },
+  tempText: {
+    fontSize: 64,
+    fontWeight: "bold",
+    color: "#FFFFFF",
+    marginVertical: 4,
+  },
+  descText: {
+    fontSize: 18,
+    color: "#A6B1C7",
+    textTransform: "capitalize",
+    marginBottom: 20,
+  },
+  statsRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    width: "100%",
+    backgroundColor: "#1A1C2E",
+    borderRadius: 12,
+    padding: 15,
+  },
+  statBox: {
+    alignItems: "center",
+  },
+  statLabel: {
+    fontSize: 12,
+    color: "#8F9BB3",
+    marginBottom: 4,
+  },
+  statValue: {
+    fontSize: 15,
+    fontWeight: "bold",
+    color: "#FFFFFF",
+  },
+});
